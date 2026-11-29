@@ -1,0 +1,2 @@
+# Optional: enables SHAP explanations in the ML Lab. The app works without it.
+shap
